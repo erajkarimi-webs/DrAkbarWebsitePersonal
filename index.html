@@ -9,12 +9,30 @@
       content="PhD water resources engineer, academic, and General Manager in Muscat, Oman. 27 peer-reviewed papers, dam safety, flood modelling, and executive advisory."
     />
     <meta name="author" content="Dr. Akbar Karimi" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta name="theme-color" content="#0F1C2E" />
+    <meta name="geo.region" content="OM-MA" />
+    <meta name="geo.placename" content="Muscat, Oman" />
     <link rel="canonical" href="https://akbar-karimi.netlify.app/" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link
+      rel="alternate"
+      type="text/plain"
+      href="https://akbar-karimi.netlify.app/llms.txt"
+      title="Dr. Akbar Karimi — LLM Summary (GEO)"
+    />
+    <link
+      rel="alternate"
+      type="text/plain"
+      href="https://akbar-karimi.netlify.app/llms-full.txt"
+      title="Dr. Akbar Karimi — Full Plain-Text CV (GEO)"
+    />
 
     <!-- Open Graph -->
     <meta property="og:type" content="profile" />
+    <meta property="og:locale" content="en_GB" />
     <meta property="og:site_name" content="Dr. Akbar Karimi" />
     <meta property="og:title" content="Dr. Akbar Karimi — Water Resources &amp; Hydraulic Engineer" />
     <meta
@@ -23,13 +41,14 @@
     />
     <meta property="og:url" content="https://akbar-karimi.netlify.app/" />
     <meta property="og:image" content="https://akbar-karimi.netlify.app/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Portrait of Dr. Akbar Karimi, water resources engineer" />
     <meta property="profile:first_name" content="Akbar" />
     <meta property="profile:last_name" content="Karimi" />
 
-    <!-- Twitter Card -->
+    <!-- Twitter / X Card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Dr. Akbar Karimi — Water Resources &amp; Hydraulic Engineer" />
     <meta
@@ -47,19 +66,47 @@
       rel="stylesheet"
     />
 
-    <!-- Structured Data: ProfilePage, Person, and linked Organizations -->
+    <!-- Structured Data (SEO & GEO): WebSite, ProfilePage, Person, Organizations, ScholarlyArticles, FAQPage -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@graph": [
           {
+            "@type": "WebSite",
+            "@id": "https://akbar-karimi.netlify.app/#website",
+            "url": "https://akbar-karimi.netlify.app/",
+            "name": "Dr. Akbar Karimi",
+            "description": "Personal website, academic CV, research profile, and executive portfolio for Dr. Akbar Karimi.",
+            "inLanguage": "en",
+            "publisher": {
+              "@id": "https://akbar-karimi.netlify.app/#person"
+            }
+          },
+          {
             "@type": "ProfilePage",
             "@id": "https://akbar-karimi.netlify.app/#profilepage",
             "url": "https://akbar-karimi.netlify.app/",
             "name": "Dr. Akbar Karimi — Water Resources & Hydraulic Engineer",
+            "dateModified": "2026-12-26",
+            "inLanguage": "en",
+            "isPartOf": {
+              "@id": "https://akbar-karimi.netlify.app/#website"
+            },
             "mainEntity": {
               "@id": "https://akbar-karimi.netlify.app/#person"
-            }
+            },
+            "hasPart": [
+              {
+                "@type": "WebPage",
+                "url": "https://akbar-karimi.netlify.app/projects/",
+                "name": "Flagship Projects — Dr. Akbar Karimi"
+              },
+              {
+                "@type": "WebPage",
+                "url": "https://akbar-karimi.netlify.app/publications/",
+                "name": "Publications — Dr. Akbar Karimi"
+              }
+            ]
           },
           {
             "@type": "Person",
@@ -68,6 +115,7 @@
             "honorificPrefix": "Dr.",
             "givenName": "Akbar",
             "familyName": "Karimi",
+            "description": "Senior water resources engineer and academic with a PhD from Sharif University of Technology and over 20 years of international experience across Iran, Oman, and Iraq.",
             "jobTitle": [
               "Water Resources & Hydraulic Engineer",
               "General Manager, AlDhafer International",
@@ -80,11 +128,14 @@
             "address": {
               "@type": "PostalAddress",
               "addressLocality": "Muscat",
+              "addressRegion": "Muscat Governorate",
               "addressCountry": "OM"
             },
             "sameAs": [
               "https://linkedin.com/in/akbar-karimi-5997981b6",
-              "https://doi.org/10.13140/RG.2.2.10222.78400"
+              "https://doi.org/10.13140/RG.2.2.10222.78400",
+              "https://aquacalcs.onhercules.app",
+              "https://brisbanehomeplanner.onhercules.app"
             ],
             "alumniOf": [
               {
@@ -96,6 +147,53 @@
                 "name": "Shiraz University"
               }
             ],
+            "hasCredential": [
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "degree",
+                "name": "PhD, Water Resources Management (Civil Engineering)",
+                "recognizedBy": {
+                  "@type": "CollegeOrUniversity",
+                  "name": "Sharif University of Technology"
+                }
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "degree",
+                "name": "MSc, Water Resources Engineering",
+                "recognizedBy": {
+                  "@type": "CollegeOrUniversity",
+                  "name": "Sharif University of Technology"
+                }
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "degree",
+                "name": "BSc, Civil Engineering",
+                "recognizedBy": {
+                  "@type": "CollegeOrUniversity",
+                  "name": "Shiraz University"
+                }
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "certification",
+                "name": "Engineers Australia Professional Engineer (Washington Accord, assessed 2009)",
+                "recognizedBy": {
+                  "@type": "Organization",
+                  "name": "Engineers Australia"
+                }
+              }
+            ],
+            "hasOccupation": {
+              "@type": "Occupation",
+              "name": "Water Resources & Hydraulic Engineer",
+              "occupationLocation": {
+                "@type": "Country",
+                "name": "Oman"
+              }
+            },
+            "knowsLanguage": ["Persian", "English", "Arabic", "Turkish/Azeri"],
             "worksFor": {
               "@id": "https://akbar-karimi.netlify.app/#aldhafer"
             },
@@ -105,6 +203,9 @@
               },
               {
                 "@id": "https://akbar-karimi.netlify.app/#mbhi"
+              },
+              {
+                "@id": "https://akbar-karimi.netlify.app/#nust"
               }
             ],
             "knowsAbout": [
@@ -118,7 +219,14 @@
               "Groundwater and Seawater Intrusion",
               "Urban Drainage and Stormwater",
               "Wastewater Treatment",
-              "Water-Energy-Food Nexus"
+              "Water-Energy-Food Nexus",
+              "HEC-HMS",
+              "HEC-RAS",
+              "SWMM",
+              "EPANET",
+              "GAMS",
+              "WEAP",
+              "SEAWAT"
             ],
             "award": "TRC / Sultan Qaboos Research and Innovation Award in Water Sciences (March 2019)"
           },
@@ -137,6 +245,84 @@
             "@type": "Organization",
             "@id": "https://akbar-karimi.netlify.app/#mbhi",
             "name": "Modern Blue Horizon International"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "@id": "https://akbar-karimi.netlify.app/#nust",
+            "name": "National University of Science and Technology (NUST Oman)",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Muscat",
+              "addressCountry": "OM"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "headline": "Hydro-economic optimisation of a novel multi-dam pumped-storage system for energy arbitrage and water-supply reliability in arid regions",
+            "author": {
+              "@id": "https://akbar-karimi.netlify.app/#person"
+            },
+            "datePublished": "2026",
+            "isPartOf": {
+              "@type": "Periodical",
+              "name": "Energy Conversion and Management"
+            },
+            "volumeNumber": "356",
+            "pagination": "121283"
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "headline": "Re-Engineering Water Bankruptcy: A Multi-Layer, Multi-Period (MLMP) framework using a Deficit Business Model (DBM)",
+            "author": {
+              "@id": "https://akbar-karimi.netlify.app/#person"
+            },
+            "sameAs": "https://doi.org/10.13140/RG.2.2.10222.78400",
+            "description": "Concept paper proposing a conceptual framework; not presented as field-tested or adopted."
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Who is Dr. Akbar Karimi?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Dr. Akbar Karimi is a water resources and hydraulic engineer and academic based in Muscat, Oman, with a PhD from Sharif University of Technology (2010) and over 20 years of international experience across Iran, Oman, and Iraq."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What are Dr. Akbar Karimi's current leadership roles?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "He serves as General Manager of AlDhafer International (tank calibration, ATG, and fuel-station services across 200+ stations in Oman) and Board Member of Modern Blue Horizon International. The School of Water Resources is currently in development (Coming soon)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How many peer-reviewed publications and citations does Dr. Akbar Karimi have?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "He has authored 27 peer-reviewed journal articles and 15 conference papers. As of May 2026 on Google Scholar, his work has 524 citations, an h-index of 12, and an i10-index of 13."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What funded research grants has Dr. Akbar Karimi led?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "He has been involved in 11 funded research projects, including 2 as Principal Investigator under Oman's TRC/MOHERI programme on Wadi Dayqah Dam pumped-storage hydropower (2021–2022) and fouling-resistant wastewater membranes (2020–2021), plus 9 Co-Investigator projects (2006–2014)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How can I contact Dr. Akbar Karimi?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "You can email Dr.akbar.karimi1978@gmail.com, call +968 9117 5743, connect on LinkedIn, or send an inquiry directly through the contact form on this website."
+                }
+              }
+            ]
           }
         ]
       }

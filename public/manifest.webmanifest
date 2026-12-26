@@ -1,0 +1,16 @@
+{
+  "name": "Dr. Akbar Karimi",
+  "short_name": "Akbar Karimi",
+  "description": "Water Resources & Hydraulic Engineer, academic, and General Manager in Muscat, Oman.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F1C2E",
+  "theme_color": "#0F1C2E",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

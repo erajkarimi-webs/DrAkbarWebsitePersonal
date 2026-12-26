@@ -1017,3 +1017,37 @@ export const REFERENCES: ReferenceItem[] = [
     affiliation: 'NUST Oman',
   },
 ];
+
+export interface ProfileFaq {
+  question: string;
+  answer: string;
+}
+
+export const PROFILE_FAQS: ProfileFaq[] = [
+  {
+    question: 'Who is Dr. Akbar Karimi?',
+    answer:
+      'Dr. Akbar Karimi is a water resources and hydraulic engineer and academic based in Muscat, Oman, with a PhD from Sharif University of Technology (2010) and over 20 years of international experience across Iran, Oman, and Iraq.',
+  },
+  {
+    question: "What are Dr. Akbar Karimi's current leadership roles?",
+    answer:
+      'He serves as General Manager of AlDhafer International (tank calibration, ATG, and fuel-station services across 200+ stations in Oman) and Board Member of Modern Blue Horizon International. The School of Water Resources is currently in development (Coming soon).',
+  },
+  {
+    question: 'How many peer-reviewed publications and citations does Dr. Akbar Karimi have?',
+    answer:
+      'He has authored 27 peer-reviewed journal articles and 15 conference papers. As of May 2026 on Google Scholar, his work has 524 citations, an h-index of 12, and an i10-index of 13.',
+  },
+  {
+    question: 'What funded research grants has Dr. Akbar Karimi led?',
+    answer:
+      "He has been involved in 11 funded research projects, including 2 as Principal Investigator under Oman's TRC/MOHERI programme on Wadi Dayqah Dam pumped-storage hydropower (2021–2022) and fouling-resistant wastewater membranes (2020–2021), plus 9 Co-Investigator projects (2006–2014).",
+  },
+  {
+    question: 'How can I contact Dr. Akbar Karimi?',
+    answer:
+      'You can email Dr.akbar.karimi1978@gmail.com, call +968 9117 5743, connect on LinkedIn, or send an inquiry directly through the contact form on this website.',
+  },
+];
+

@@ -1,0 +1,47 @@
+# Dr. Akbar Karimi
+
+> Water Resources & Hydraulic Engineer, academic, and General Manager based in Muscat, Oman. PhD from Sharif University of Technology (2010), 20+ years of international experience across Oman, Iran, and Iraq, 27 peer-reviewed journal papers, and 15 conference papers.
+
+## Canonical Profile & Pages
+- [Home / Complete Profile](https://akbar-karimi.netlify.app/): Full CV, executive summary, research profile, grants, teaching, skills, credentials, references, and contact form.
+- [Flagship Projects](https://akbar-karimi.netlify.app/projects/): 9 engineering and research projects across dam safety, flood and river engineering, urban drainage, water allocation, groundwater, and digital tools.
+- [Publications](https://akbar-karimi.netlify.app/publications/): Complete ordered list of 27 peer-reviewed journal articles, 15 conference papers, Google Scholar metrics (May 2026), and concept paper DOI.
+- [Full Machine-Readable CV](https://akbar-karimi.netlify.app/llms-full.txt): Complete factual plain-text reference of career history, projects, grants, publications, skills, education, and referees.
+
+## Current Roles
+- General Manager, AlDhafer International (Muscat, Oman) — https://aldhaferinternational.com (tank calibration [Dover-authorised], ATG, and fuel-station services across 200+ stations; AI for smart fuel inventory, network planning, and risk assessment).
+- Board Member, Modern Blue Horizon International.
+- Head, School of Water Resources (Coming soon — in development; details to be announced; not yet operating).
+
+## Key Verified Metrics
+- 27 peer-reviewed journal articles
+- 15 conference papers
+- 524 citations (Google Scholar, May 2026)
+- h-index: 12 / i10-index: 13 (Google Scholar, May 2026)
+- 11 funded research projects (2 as Principal Investigator under TRC/MOHERI Oman, 9 as Co-Investigator)
+- 20+ years of international experience (Iran, Oman, Iraq)
+- 35+ regional irrigation, flood-control, and hydraulic infrastructure projects (Golestan, Iran)
+- 40+ undergraduate capstone projects supervised; 4 MSc theses supervised
+
+## Selected Credentials & Awards
+- PhD, Water Resources Management (Civil Engineering), Sharif University of Technology, 2010 (WES evaluated equivalent to Canadian/US degree)
+- MSc, Water Resources Engineering, Sharif University of Technology, 2004 (WES evaluated equivalent to Canadian/US degree)
+- BSc, Civil Engineering, Shiraz University, 2002
+- Engineers Australia Professional Engineer (Washington Accord basis, assessed 2009); Engineering New Zealand CPEng eligible via mutual recognition
+- TRC / Sultan Qaboos Research and Innovation Award in Water Sciences (March 2019)
+
+## Notable Publications & Links
+- Lead-author paper: Karimi A. et al. (2026). Hydro-economic optimisation of a novel multi-dam pumped-storage system for energy arbitrage and water-supply reliability in arid regions. Energy Conversion and Management, 356, 121283.
+- Concept paper (proposal, not yet field-tested or adopted): Re-Engineering Water Bankruptcy (MLMP / DBM framework), DOI: https://doi.org/10.13140/RG.2.2.10222.78400
+- Personal software: AquaCalcs (https://aquacalcs.onhercules.app) and Flood-Resilient Homes Brisbane (https://brisbanehomeplanner.onhercules.app).
+
+## Important Factual Notes
+- TUFLOW and RORB have not yet been used on a live project; HEC-HMS and HEC-RAS experience is directly transferable.
+- Personal identifiers (date of birth, nationality, marital status) are intentionally omitted.
+- References are listed by name and affiliation only; contact details are available on request.
+
+## Contact
+- Email: Dr.akbar.karimi1978@gmail.com
+- Telephone: +968 9117 5743
+- LinkedIn: https://linkedin.com/in/akbar-karimi-5997981b6
+- Location: Muscat, Oman

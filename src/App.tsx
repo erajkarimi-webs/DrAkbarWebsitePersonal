@@ -20,6 +20,7 @@ import {
   LICENCES_AND_AWARDS,
   PEER_REVIEW_JOURNALS,
   PROFESSIONAL_TRAINING,
+  PROFILE_FAQS,
   PROJECT_TAGS,
   REFERENCES,
   SITE,
@@ -950,6 +951,37 @@ export default function App() {
           </div>
         </section>
 
+        {/* Compact factual FAQ (aligned with FAQPage JSON-LD for SEO & GEO) */}
+        <section id="faq" className="bg-white border-b border-[#DCE2E8]">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16 space-y-6">
+            <div className="space-y-1.5">
+              <p className="font-data text-xs font-semibold tracking-[0.06em] text-[#4A5A6A]">
+                Quick answers
+              </p>
+              <h2 className="font-display font-bold text-2xl sm:text-[1.75rem] tracking-tight text-[#16212F]">
+                Frequently Asked Questions
+              </h2>
+            </div>
+
+            <div className="divide-y divide-[#DCE2E8] border-t border-b border-[#DCE2E8] max-w-4xl">
+              {PROFILE_FAQS.map((item) => (
+                <details key={item.question} className="py-4 group">
+                  <summary className="flex items-center justify-between gap-4 font-sans font-semibold text-[15.5px] text-[#16212F] cursor-pointer hover:text-[#145E66] transition-colors">
+                    <span>{item.question}</span>
+                    <ChevronDown
+                      className="w-4 h-4 text-[#4A5A6A] shrink-0 transition-transform group-open:rotate-180"
+                      aria-hidden="true"
+                    />
+                  </summary>
+                  <p className="mt-2.5 text-[15px] leading-relaxed text-[#334354] max-w-prose">
+                    {item.answer}
+                  </p>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* Section 13: Contact */}
         <section id="contact" className="bg-[#0F1C2E] text-white">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
@@ -1044,16 +1076,30 @@ export default function App() {
       </main>
 
       <footer className="bg-[#0B1522] border-t border-white/10 text-[#A8B9CA]">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs font-data">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col md:flex-row md:items-center justify-between gap-4 text-xs font-data">
           <div className="space-y-1">
             <p className="text-[#E0E8F0]">Dr. Akbar Karimi · Muscat, Oman</p>
             <p>
               Personal identifiers (date of birth, nationality, marital status) intentionally omitted.
             </p>
           </div>
-          <p className="whitespace-nowrap">
-            &copy; {SITE.currentYear} Akbar Karimi · Last updated {SITE.lastUpdated}
-          </p>
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <a href="/projects/" className="hover:text-white underline-offset-4 hover:underline">
+              Projects index
+            </a>
+            <a href="/publications/" className="hover:text-white underline-offset-4 hover:underline">
+              Publications index
+            </a>
+            <a href="/llms.txt" className="hover:text-white underline-offset-4 hover:underline">
+              llms.txt
+            </a>
+            <a href="/sitemap.xml" className="hover:text-white underline-offset-4 hover:underline">
+              Sitemap
+            </a>
+            <span className="whitespace-nowrap">
+              &copy; {SITE.currentYear} Akbar Karimi · Last updated {SITE.lastUpdated}
+            </span>
+          </div>
         </div>
       </footer>
     </div>

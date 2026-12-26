@@ -1,0 +1,175 @@
+@import "tailwindcss";
+
+@theme {
+  /* Institutional Executive-Academic Palette */
+  --color-ink: #0f1c2e;
+  --color-navy: #16263b;
+  --color-navy-soft: #1f334d;
+  --color-paper: #ffffff;
+  --color-paper-alt: #f5f7fa;
+  --color-paper-card: #ffffff;
+  --color-ink-paper: #16212f;
+  --color-muted-paper: #4a5a6a;
+  --color-teal: #5cc4c9;
+  --color-teal-dark: #145e66;
+  --color-bronze: #d7a86e;
+  --color-bronze-dark: #7d5324;
+  --color-hairline: #dce2e8;
+  --color-hairline-strong: #c6d0da;
+
+  /* Classic Typography: Times/Baskerville Serif + Gill Sans / Humanist Sans */
+  --font-display: "Libre Baskerville", "Times New Roman", Times, Georgia, serif;
+  --font-sans: "Gill Sans", "Gill Sans MT", "Source Sans 3", Arial, Helvetica, sans-serif;
+  --font-sans-ui: "Gill Sans", "Gill Sans MT", "Source Sans 3", Arial, Helvetica, sans-serif;
+  --font-body: "Source Sans 3", "Gill Sans", "Gill Sans MT", Arial, Helvetica, sans-serif;
+}
+
+:root {
+  --accent: var(--color-teal);
+  --accent-on-paper: var(--color-teal-dark);
+  --accent-btn-bg: #5cc4c9;
+  --accent-btn-text: #0f1c2e;
+  --accent-soft: rgba(20, 94, 102, 0.08);
+}
+
+[data-lens="practice"] {
+  --accent: var(--color-bronze);
+  --accent-on-paper: var(--color-bronze-dark);
+  --accent-btn-bg: #d7a86e;
+  --accent-btn-text: #0f1c2e;
+  --accent-soft: rgba(125, 83, 36, 0.09);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-paper);
+  color: var(--color-ink-paper);
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 1.03rem;
+  line-height: 1.65;
+  background-color: var(--color-paper);
+  color: var(--color-ink-paper);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+.font-display {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+h3 {
+  font-family: var(--font-sans-ui);
+  text-wrap: balance;
+}
+
+.font-data {
+  font-family: var(--font-sans-ui);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Accessible focus outlines */
+:focus-visible {
+  outline: 2px solid var(--accent-on-paper);
+  outline-offset: 3px;
+}
+
+.bg-\[\#0F1C2E\] :focus-visible,
+.bg-\[\#16263B\] :focus-visible {
+  outline-color: var(--accent);
+}
+
+/* Skip link */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: #ffffff;
+  color: #0f1c2e;
+  padding: 0.75rem 1.25rem;
+  font-family: var(--font-sans-ui);
+  font-size: 0.875rem;
+  font-weight: 600;
+  border-radius: 0 0 6px 0;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+/* Accent utilities mapped to active lens */
+.accent-text {
+  color: var(--accent);
+}
+
+.accent-text-paper {
+  color: var(--accent-on-paper);
+}
+
+.accent-bg {
+  background-color: var(--accent-btn-bg);
+  color: var(--accent-btn-text);
+}
+
+/* Subtle orchestrated hero reveal */
+@keyframes heroRise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-reveal {
+  animation: heroRise 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.hero-reveal-delay-1 {
+  animation-delay: 60ms;
+}
+
+.hero-reveal-delay-2 {
+  animation-delay: 120ms;
+}
+
+.hero-reveal-delay-3 {
+  animation-delay: 180ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero-reveal,
+  .hero-reveal-delay-1,
+  .hero-reveal-delay-2,
+  .hero-reveal-delay-3 {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Clean custom styling for academic details disclosures */
+details > summary {
+  list-style: none;
+}
+
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Anchor scroll offset for sticky header */
+section[id] {
+  scroll-margin-top: 5rem;
+}

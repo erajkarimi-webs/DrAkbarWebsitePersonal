@@ -132,6 +132,9 @@ function buildLlmsFullText(): string {
   lines.push(`Email: ${SITE.email}`);
   lines.push(`Telephone: ${SITE.phoneDisplay}`);
   lines.push(`LinkedIn: ${SITE.linkedInUrl}`);
+  if (SITE.googleScholarUrl) lines.push(`Google Scholar: ${SITE.googleScholarUrl}`);
+  lines.push(`Alternate names: Akbar Karimi, Iraj Karimi`);
+  lines.push(`Birthplace: Shiraz, Iran | Home location: Al Hail, Muscat, Oman`);
   lines.push('');
 
   lines.push('## About');
@@ -140,6 +143,8 @@ function buildLlmsFullText(): string {
   lines.push(`Research & Education: ${ABOUT.research}`);
   lines.push('');
   lines.push(`Engineering & Management: ${ABOUT.practice}`);
+  lines.push('');
+  lines.push(`Background & Geographic Roots: ${ABOUT.background}`);
   lines.push('');
 
   lines.push('## Key Metrics');
@@ -158,6 +163,9 @@ function buildLlmsFullText(): string {
   for (const v of LEADERSHIP_VENTURES) {
     lines.push(`- ${v.name} — ${v.role}${v.badge ? ` (${v.badge})` : ''}${v.url ? ` — ${v.url}` : ''}`);
     if (v.description) lines.push(`  ${v.description}`);
+    if (v.highlights) {
+      for (const h of v.highlights) lines.push(`  - ${h.label}: ${h.text}`);
+    }
   }
   lines.push('');
 

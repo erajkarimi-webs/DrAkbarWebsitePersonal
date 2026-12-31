@@ -27,6 +27,7 @@ export interface LeadershipVenture {
   url?: string;
   badge?: string;
   description?: string;
+  highlights?: { label: string; text: string }[];
   note?: string;
 }
 
@@ -95,17 +96,18 @@ export const SITE = {
   eyebrow: 'Water Resources & Hydraulic Engineer · Muscat, Oman',
   canonicalUrl: 'https://akbar-karimi.netlify.app/',
   portraitSrc: '/assets/aistudio/Dr_Akbar_Image_1_8b528c7c.jpg',
-  portraitAlt: 'Portrait of Dr. Akbar Karimi, water resources engineer',
-  cvUrl: '/Karimi_CV.pdf',
+  portraitAlt: 'Dr. Akbar Karimi',
+  portraitTitle: 'Dr. Akbar Karimi - Water Resources & Civil Engineer',
+  cvUrl: '/Dr-Akbar-Karimi-CV.pdf',
   email: 'Dr.akbar.karimi1978@gmail.com',
   formRecipientEmail: 'erajkarimi@gmail.com',
   web3FormsAccessKey: 'c565d208-74fd-44d4-9e84-4977c4643ccd',
   phoneDisplay: '+968 9117 5743',
   phoneHref: 'tel:+96891175743',
-  linkedInUrl: 'https://linkedin.com/in/akbar-karimi-5997981b6',
-  // Set these once final profile URLs are supplied. Leaving empty avoids dead links.
+  linkedInUrl: 'https://www.linkedin.com/in/akbar-karimi-5997981b6',
+  // Set once final ResearchGate profile URL is supplied. Leaving empty avoids dead links.
   researchGateUrl: '',
-  googleScholarUrl: '',
+  googleScholarUrl: 'https://scholar.google.com/citations?user=fbmaOb8AAAAJ',
   lastUpdated: 'December 2026',
   currentYear: 2026,
 };
@@ -163,6 +165,8 @@ export const ABOUT = {
     '27 peer-reviewed journal papers and 15 conference papers; Principal Investigator on two national TRC grants in Oman, including a multi-dam pumped-storage study published in Energy Conversion and Management (Elsevier, 2026); Co-Investigator on nine further funded projects; twelve years of curriculum leadership at NUST Oman; 4 MSc theses supervised; TRC / Sultan Qaboos Research and Innovation Award in Water Sciences (2019).',
   practice:
     'Delivery across hydrological investigation, flood and dam-safety analysis, river engineering, urban drainage and sewer design, wastewater treatment process design, groundwater and seawater-intrusion management and multi-reservoir allocation; technical leadership of a USD 600,000–700,000 tank-calibration programme for Shell Oman, OmanOil and Al Maha, including leading the client presentations that secured two of those contracts (2018 and 2020; the Al Maha contract runs through 2027).',
+  background:
+    'Born in Shiraz, Iran, Dr. Akbar Karimi has lived across several neighborhoods in Shiraz (Qavami Area, Zerehi Street, Havaboard Area, Istgah 1, and Motahari Boulevard) and studied at Shiraz University and Sharif University of Technology. He also lived in Tehran (Roodaki Area, Navvab, and Pounak) before residing and working in Muscat, Oman (Al Hail and Al Khoudh).',
 };
 
 export const LEADERSHIP_VENTURES: LeadershipVenture[] = [
@@ -176,12 +180,27 @@ export const LEADERSHIP_VENTURES: LeadershipVenture[] = [
   {
     name: 'Modern Blue Horizon International',
     role: 'Board Member',
+    description:
+      'Managing company relations, business administration and business development.',
   },
   {
     name: 'School of Water Resources',
     role: 'Head',
     badge: 'Coming soon',
-    description: 'In development. Details to be announced.',
+    highlights: [
+      {
+        label: 'Strategy',
+        text: 'Implementing a 3-year plan focused on AI-driven climate resilience and circular water systems.',
+      },
+      {
+        label: 'Leadership',
+        text: 'Overseeing curriculum modernization, faculty development, and Washington Accord accreditation.',
+      },
+      {
+        label: 'Innovation',
+        text: 'Bridging academia and industry through commercialized AI tools and entrepreneurial partnerships.',
+      },
+    ],
   },
 ];
 
@@ -1032,7 +1051,7 @@ export const PROFILE_FAQS: ProfileFaq[] = [
   {
     question: "What are Dr. Akbar Karimi's current leadership roles?",
     answer:
-      'He serves as General Manager of AlDhafer International (tank calibration, ATG, and fuel-station services across 200+ stations in Oman) and Board Member of Modern Blue Horizon International. The School of Water Resources is currently in development (Coming soon).',
+      'He serves as General Manager of AlDhafer International (tank calibration, ATG, and fuel-station services across 200+ stations in Oman) and Board Member of Modern Blue Horizon International (managing company relations, business administration, and business development). The School of Water Resources has not yet started (Coming soon).',
   },
   {
     question: 'How many peer-reviewed publications and citations does Dr. Akbar Karimi have?',

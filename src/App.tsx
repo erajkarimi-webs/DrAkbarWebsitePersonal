@@ -172,8 +172,8 @@ export default function App() {
                     Get in touch
                   </a>
                   <a
-                    href={SITE.cvUrl}
-                    download="Karimi_CV.pdf"
+                    href="/Dr-Akbar-Karimi-CV.pdf"
+                    download="Dr-Akbar-Karimi-CV.pdf"
                     className="inline-flex items-center gap-2 px-5 py-2.5 rounded-[4px] font-data text-sm font-medium text-white border border-white/28 hover:border-white/60 hover:bg-white/6 transition-colors whitespace-nowrap"
                   >
                     <Download className="w-4 h-4" aria-hidden="true" />
@@ -234,6 +234,7 @@ export default function App() {
                     <img
                       src={SITE.portraitSrc}
                       alt={SITE.portraitAlt}
+                      title={SITE.portraitTitle}
                       width={330}
                       height={330}
                       loading="eager"
@@ -328,6 +329,15 @@ export default function App() {
                     </>
                   )}
                 </div>
+
+                <div className="pt-5 border-t border-[#DCE2E8]">
+                  <h3 className="font-data text-xs font-semibold tracking-wide text-[#4A5A6A] mb-2">
+                    Background &amp; Geographic Roots
+                  </h3>
+                  <p className="text-[15px] leading-[1.7] text-[#334354]">
+                    {ABOUT.background}
+                  </p>
+                </div>
               </div>
             </div>
           </div>
@@ -369,6 +379,18 @@ export default function App() {
                       <p className="text-[15px] leading-relaxed text-[#334354]">
                         {venture.description}
                       </p>
+                    )}
+                    {venture.highlights && venture.highlights.length > 0 && (
+                      <dl className="space-y-2.5 pt-1 text-[14.5px] leading-relaxed text-[#334354]">
+                        {venture.highlights.map((item) => (
+                          <div key={item.label}>
+                            <dt className="font-data text-xs font-semibold text-[#16212F]">
+                              {item.label}
+                            </dt>
+                            <dd>{item.text}</dd>
+                          </div>
+                        ))}
+                      </dl>
                     )}
                   </div>
 

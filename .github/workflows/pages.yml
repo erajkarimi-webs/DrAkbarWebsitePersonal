@@ -19,7 +19,16 @@ jobs:
         with:
           node-version: "22"
       - run: npm install --legacy-peer-deps
-      - run: npm run build -- --base=/DrAkbarWebsitePersonal/
+      - run: npm run build
+      - run: npx vite build --base=/DrAkbarWebsitePersonal/
+      - run: |
+          node -e '
+            const fs = require("fs");
+            const p = "dist/index.html";
+            let html = fs.readFileSync(p, "utf8");
+            html = html.replace(/(href|src)="\/(?!\/|DrAkbarWebsitePersonal\/)/g, "$1=\"/DrAkbarWebsitePersonal/");
+            fs.writeFileSync(p, html);
+          '
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
